@@ -2,4 +2,3 @@
 Html editor
 
 
-https://tailwindcss.com
